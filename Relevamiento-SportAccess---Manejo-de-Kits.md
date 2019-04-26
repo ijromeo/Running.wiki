@@ -1,8 +1,22 @@
 # La idea de este apartado es ir dejando plasmado lo que relevamos de esta pagina: ventajas, desventajas, cosas a "imitar", cosas a descartar, cosas a mejorar. Lo que se nos ocurra.
 
 * El sitio es visualmente atractivo.
-* La carga del sitio es un poco lenta.
+* Solo la imagen de fondo es atractiva. La visual y diseño de los campos no esta buena.
+* La carga del sitio es un poco lenta a veces.
 * Cuando me logueo no tengo una informacion de mi usuario, no hay opcion para desloguear, nada.
 * No tiene una seccion de ayuda.
 * No lo pude analizar a fondo, pero se me hace que la navegacion entre secciones no esta bien manejada.
 * En relacion al punto anterior, no tiene una interfaz de navegacion clara. Un "home". Nada.
+* En la documentacion que nos paso Maxi, el apartado entrega va a mejorar se supone. Tener en cuenta esas mejoras para aplicar.
+* En el apartado entrega al principio solo nos aparece un menu buscar. No aclara ni por cual campo se debe buscar
+* No deberia haber solo un buscador, tambien tendria que haber una lista tipo historial con los ultimos registros ingresados en el sistema. Le facilita la vida al usuario.
+* El buscador se puede mejorar por uno mas moderno. Mientras el usuario tipea puede autocompletarse con el campo que puede estar buscando
+* Cuando buscas por apellido, te devuelve una lista con corredores. Dicha lista no tiene headers.
+* En esta lista, no esta el campo "Sexo". Si bien uno se da cuenta el sexo de una persona por su nombre, es un campo que deberia estar. Cabe aclarar que cuando ves los detalles del corredor si aparece el sexo.
+* Se supone que el modulo entrega te permite modificar datos del corredor, si es que alguno esta mal. No te permite modificar todos los datos y esto habria que evaluarlo cuidadosamente: queremos que se modifiquen desde ahi los datos? De hacerlo, necesitamos asegurar la consistencia de los datos en toda nuestra base(algo obvio pero que hoy no debe estar ocurriendo ya que no tienen una base centralizada)
+* El calendario fecha de emision de un apto fisico me deja elegir un dia posterior al dia actual.
+* Cuando entrego un dorsal, no hace un control de numero. Le puse algo asi como 9999999999999999999 y me dejo guardarlo y despues en dorsal te aparece 2147483647 que es el maximo numero permitido para un campo Int32. Es un detalle, pero no deberia pasar.
+* Por que el dorsal lo ingresa manualmente una persona? Teniendo las cosas centralizadas, quizas el dorsal lo podria asignar aleatoriamente el sistema. Maxi dijo que esta todo coordinado para no repetir dorsales entre organizadores, habria que ver eso.
+* En el apartado Configuracion de Asistencia te deja elegir que el sistema no controle dorsales repetidos. Por que?
+* En el stock de remeras, hay una remera con stock -1. Como paso eso???? No esta controlado.
+
