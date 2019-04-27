@@ -19,3 +19,5 @@
 * Por que el dorsal lo ingresa manualmente una persona? Teniendo las cosas centralizadas, quizas el dorsal lo podria asignar aleatoriamente el sistema. Maxi dijo que esta todo coordinado para no repetir dorsales entre organizadores, habria que ver eso.
 * En el apartado Configuracion de Asistencia te deja elegir que el sistema no controle dorsales repetidos. Por que?
 * En el stock de remeras, hay una remera con stock -1. Como paso eso????
+* En la nueva version parece que van a incluir un lector de codigo de barras. En principio ahi estamos en desventaja, pero se puede ir pensando que vuelta darle para competirle a eso. (Se me ocurre algo con el celular de cada operador, en definitiva es un codigo QR publicado a una web, no hace falta que el celular tenga ninguna app ni ningun sistema y suprimis el gasto de comprar un lector. Pero lo podemos pensar mejor)
+* Hay una seccion Ranking donde se rankea cada sucursal. Cual es el criterio de ranking y para que lo usan?
