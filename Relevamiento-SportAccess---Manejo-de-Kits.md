@@ -28,4 +28,9 @@ Voy a agregar detalles que no se especifiquen más arriba:
 - Al finalizar el sitio debería tener información de contacto, ayuda, acerca de nosotros. De manera ordenada y no molesta 
 para el usuario. Independientemente de que esta sección no la vean los corredores / usuarios, debe estar, porque es 
 publicidad para nosotros mismos y hasta pueden ponerse en contacto con nosotros. 
-- 
+- ¿quien da de alta los kits en el stock?
+- hay que determinar si esta sección del sitio tiene que administrar inscripciones, yo creo que no. La sección de EDITAR INSCRIPCIÓN dentro de ASISTENCIA, entra en un loop infinito cuando intentas modificar una inscripción. Un ejemplo más de la mala navegación. 
+- Algo que creo que es a imitar es la parte de las estadísticas de stock, se podría pensar en alertas de umbral excedido. 
+Igualmente si se inscribieron 100 personas y se compraron 100 kits, no debería haber inconvenientes. 
+Tengo la captura de la pantalla actual acerca de las estadísticas, habría que pensar bien en los campos que se necesitan. 
+
