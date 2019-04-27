@@ -3,8 +3,8 @@
 * El sitio es visualmente atractivo.
 * Solo la imagen de fondo es atractiva. La visual y diseño de los campos no esta buena.
 * La carga del sitio es un poco lenta a veces.
-* Cuando me logueo no tengo una informacion de mi usuario, no hay opcion para desloguear, nada.
-* No tiene una seccion de ayuda.
+* Cuando me logueo no tengo una información de mi usuario, no hay opción para desloguear, nada.
+* No tiene una sección de ayuda.
 * No lo pude analizar a fondo, pero se me hace que la navegacion entre secciones no esta bien manejada.
 * En relacion al punto anterior, no tiene una interfaz de navegacion clara. Un "home". Nada.
 * En la documentacion que nos paso Maxi, el apartado entrega va a mejorar se supone. Tener en cuenta esas mejoras para aplicar.
@@ -21,3 +21,11 @@
 * En el stock de remeras, hay una remera con stock -1. Como paso eso????
 * En la nueva version parece que van a incluir un lector de codigo de barras. En principio ahi estamos en desventaja, pero se puede ir pensando que vuelta darle para competirle a eso. (Se me ocurre algo con el celular de cada operador, en definitiva es un codigo QR publicado a una web, no hace falta que el celular tenga ninguna app ni ningun sistema y suprimis el gasto de comprar un lector. Pero lo podemos pensar mejor)
 * Hay una seccion Ranking donde se rankea cada sucursal. Cual es el criterio de ranking y para que lo usan?
+
+Voy a agregar detalles que no se especifiquen más arriba: 
+- La web nunca me deslogueo (si o si tiene que tener login / logout / tiempo de expiración del login inactivo)
+- Si achicamos el zoom recién se puede ver un menú en la parte inferior y el boton de SALIR. 
+- Al finalizar el sitio debería tener información de contacto, ayuda, acerca de nosotros. De manera ordenada y no molesta 
+para el usuario. Independientemente de que esta sección no la vean los corredores / usuarios, debe estar, porque es 
+publicidad para nosotros mismos y hasta pueden ponerse en contacto con nosotros. 
+- 
