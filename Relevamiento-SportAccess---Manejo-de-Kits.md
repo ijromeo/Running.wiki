@@ -18,5 +18,4 @@
 * Cuando entrego un dorsal, no hace un control de numero. Le puse algo asi como 9999999999999999999 y me dejo guardarlo y despues en dorsal te aparece 2147483647 que es el maximo numero permitido para un campo Int32. Es un detalle, pero no deberia pasar.
 * Por que el dorsal lo ingresa manualmente una persona? Teniendo las cosas centralizadas, quizas el dorsal lo podria asignar aleatoriamente el sistema. Maxi dijo que esta todo coordinado para no repetir dorsales entre organizadores, habria que ver eso.
 * En el apartado Configuracion de Asistencia te deja elegir que el sistema no controle dorsales repetidos. Por que?
-* En el stock de remeras, hay una remera con stock -1. Como paso eso???? No esta controlado.
-
+* En el stock de remeras, hay una remera con stock -1. Como paso eso????
