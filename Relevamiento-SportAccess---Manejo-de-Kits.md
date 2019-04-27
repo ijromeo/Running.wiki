@@ -34,7 +34,9 @@ publicidad para nosotros mismos y hasta pueden ponerse en contacto con nosotros.
 Igualmente si se inscribieron 100 personas y se compraron 100 kits, no debería haber inconvenientes. 
 Tengo la captura de la pantalla actual acerca de las estadísticas, habría que pensar bien en los campos que se necesitan.
 - Descargue los tres excel que deja sacar de EXPORTAR DATOS, tal vez la info sea falsa, dudo que puedan armar un script para ir generando tanta data. Son más de 7mil contactos. 
-- Creo que hay que mantener el tema de los usuarios con categoría de admin, operador, y usuario standar, para que solo los habilitados puedan despachar por ejemplo, otros administrar datos (pensar bien en esto), se puede generar una auditoria sobre que usuario despacho tal kit, todo esto se aloja en la base. 
+- Creo que hay que mantener el tema de los usuarios con categoría de admin, operador, y usuario standar, para que solo los habilitados puedan despachar por ejemplo, otros administrar datos (pensar bien en esto), se puede generar una auditoria sobre que usuario despacho tal kit, todo esto se aloja en la base.
+Si Maxi vende el servicio solamente de entrega de kits, van a tener que pasarle un csv con la gente anotada a la carrera, un csv con un formato que nosotros definamos, para que el pueda hacer una carga masiva y pueda despachar los kits. 
+Estos datos se van a alojar en la base, pero estos usuarios no van a haberse logueado nunca en la web, no tiene usuario en la web, tal vez nos falten datos. ¿que pasa si despues uno de ellos entra a la web y se registra? El campo dni por ejemplo va a ser repetido.
 - Creo que el apartado Ranking sirve para identificar en que lugar se despacharon mas kits. Tal vez se pueda sumar esta info en la sección estadísticas. 
 - La estadísticas del stock por talle de remera, puede estar en el apartado estadísticas. 
 - Tal vez haya que pensar la forma de auditar cuantos kits entregó cada operados, para mantener el control de stock y que no puedan robar kits. 
