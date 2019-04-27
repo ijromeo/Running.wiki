@@ -32,5 +32,13 @@ publicidad para nosotros mismos y hasta pueden ponerse en contacto con nosotros.
 - hay que determinar si esta sección del sitio tiene que administrar inscripciones, yo creo que no. La sección de EDITAR INSCRIPCIÓN dentro de ASISTENCIA, entra en un loop infinito cuando intentas modificar una inscripción. Un ejemplo más de la mala navegación. 
 - Algo que creo que es a imitar es la parte de las estadísticas de stock, se podría pensar en alertas de umbral excedido. 
 Igualmente si se inscribieron 100 personas y se compraron 100 kits, no debería haber inconvenientes. 
-Tengo la captura de la pantalla actual acerca de las estadísticas, habría que pensar bien en los campos que se necesitan. 
+Tengo la captura de la pantalla actual acerca de las estadísticas, habría que pensar bien en los campos que se necesitan.
+- Descargue los tres excel que deja sacar de EXPORTAR DATOS, tal vez la info sea falsa, dudo que puedan armar un script para ir generando tanta data. Son más de 7mil contactos. 
+- Creo que hay que mantener el tema de los usuarios con categoría de admin, operador, y usuario standar, para que solo los habilitados puedan despachar por ejemplo, otros administrar datos (pensar bien en esto), se puede generar una auditoria sobre que usuario despacho tal kit, todo esto se aloja en la base. 
+- Creo que el apartado Ranking sirve para identificar en que lugar se despacharon mas kits. Tal vez se pueda sumar esta info en la sección estadísticas. 
+- La estadísticas del stock por talle de remera, puede estar en el apartado estadísticas. 
+- Tal vez haya que pensar la forma de auditar cuantos kits entregó cada operados, para mantener el control de stock y que no puedan robar kits. 
+- La sección productos es inutilizable, tampoco se me ocurre para que puede servir. 
+- En el apartado de estadísticas, tal vez tenga que existir una opción que sea "CARGAR STOCK", para que puedan subirlo con un csv (pensar otra vez en quien sube los kits disponibles o comprados y de que forma lo hace, tal vez tenga que existir la opcion de ir cargando de a uno los kits, y tbm una carga masiva por csv)
+ 
 
