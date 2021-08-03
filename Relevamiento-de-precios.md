@@ -1,0 +1,1 @@
+- EventBrite: Plan basico 5,99% + IVA. Pagina con  info: https://www.eventbrite.com.ar/organizer/pricing
